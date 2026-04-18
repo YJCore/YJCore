@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+
+# OS / temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Local shell history / env
+.bash_history
+.env
+.env.*
+
+# Java / Kotlin crash dumps
+hs_err_pid*
+replay_pid*

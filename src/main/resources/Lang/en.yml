@@ -1,0 +1,322 @@
+# ==========================================
+# GENERAL
+# ==========================================
+
+general:
+  players-only: "&cThis command is for players only."
+  module-restarted: "&aRestarted module: {module}"
+  module-not-found: "&cModule not found: {module}"
+  module-list: "&eModules: &f{modules}"
+  usage-core-restart: "&eUsage: /yjcore <module> restart or /yjcore modules or /yjcore validate"
+  compatibility-warning: "&eCompatibility warning: {details}"
+  no-permission: "&cYou do not have permission."
+  player-not-found: "&cPlayer not found."
+  invalid-number: "&cInvalid number."
+  command-cancelled: "&7Operation cancelled."
+  language-set-ar: "&aLanguage changed to Arabic."
+  language-set-en: "&aLanguage changed to English."
+  rank-module-not-ready: "&cRank module is not ready right now."
+  readiness-summary: "&eReadiness summary: &aOK={ok} &eWARN={warn} &cFAIL={fail}"
+  readiness-item: "&7[{status}] &f{id}: &e{message}"
+  readiness-smoke: "&eRuntime smoke check executed. Review runtime-readiness.txt"
+  help:
+    header: "&6YJCore Help"
+    admin-title: "&cAdmin Commands"
+    admin-modules: "&e/yjcore modules &7- Lists all installed YJCore modules."
+    admin-validate: "&e/yjcore validate &7- Runs a readiness check for configs, files and runtime state."
+    admin-smoke: "&e/yjcore smoke &7- Runs the runtime smoke check and writes readiness details."
+    admin-restart: "&e/yjcore <module> restart &7- Restarts one YJCore module safely."
+    player-title: "&aPlayer Commands"
+    player-ar: "&e/ar &7- Switches your language to Arabic."
+    player-en: "&e/en &7- Switches your language to English."
+    player-rank: "&e/rank &7- Shows rank info, available ranks and your current rank details."
+    player-ach: "&e/ach &7- Opens achievements, progress and claimable rewards."
+    player-ec: "&e/ec &7- Opens your EnderChest pages based on your unlocked level."
+    player-tpa: "&e/tpa <player> &7- Sends a teleport request to another player."
+    player-death: "&e/death back &7- Returns you to your latest active corpse if available."
+    player-home: "&e/home &7- Opens your homes menu and lets you teleport, save or manage homes."
+    player-sb: "&e/sb &7- Toggles your scoreboard display."
+    player-clan: "&e/clan &7- Opens clan actions like create, invite, chat and management."
+    player-bank: "&e/bank &7- Opens your bank menu, balance actions and daily rewards."
+    player-bal: "&e/bal &7- Shows your current money balance."
+    player-shop: "&e/shop &7- Opens the shop system, including rank shop and selling menus when allowed."
+    player-sell: "&e/sell <player> <price> &7- Creates a player-to-player item sale offer."
+
+# ==========================================
+# RANK
+# ==========================================
+
+rank:
+  set-success: "&aAssigned rank {rank} to {player}."
+  reset-success: "&aReset {player}'s rank to default."
+  remove-success: "&aRemoved {player}'s current rank."
+  rank-up: "&aYou have been promoted to {rank}."
+  no-rank-found: "&cRank not found."
+  perms-added: "&aAdded permission {permission} to {player}."
+  perms-removed: "&cRemoved permission {permission} from {player}."
+  list: "&eRanks: &f{ranks}"
+  extra-permissions: "&eExtra permissions of {player}: &f{permissions}"
+
+  help:
+    list: "&e/rank list"
+    info: "&e/rank info <rank>"
+    set: "&e/rank set <player> <rank>"
+    reset: "&e/rank reset <player>"
+    remove: "&e/rank remove <player>"
+    perms-add: "&e/rank perms add <player> <permission>"
+    perms-remove: "&e/rank perms remove <player> <permission>"
+    perms-list: "&e/rank perms list <player>"
+    playerinfo: "&e/rank playerinfo <player>"
+
+  info:
+    rank: "&eRank: &f{rank}"
+    weight: "&eWeight: &f{weight}"
+    default: "&eDefault: &f{default}"
+    display: "&eDisplay: &f{display}"
+    permissions: "&ePermissions: &f{permissions}"
+
+  player-info-line-player: "&ePlayer: &f{player}"
+  player-info-line-rank: "&eRank: &f{rank}"
+  player-info-line-effective: "&eEffective permissions: &f{permissions}"
+
+# ==========================================
+# ACHIEVEMENTS
+# ==========================================
+
+achievements:
+  task-completed: "&aYou completed the task: {task}"
+  task-reward-received: "&6You received the task reward: {reward}"
+  achievement-completed: "&aYou completed the achievement: {achievement}"
+  achievement-ready-to-claim: "&eAchievement {achievement} is ready to claim. Use /ach"
+  achievement-claimed: "&aAchievement reward claimed: {achievement}"
+  claim-all-claimed: "&aClaimed all ready achievements: {count}"
+  no-achievements-to-claim: "&7You have no achievements ready to claim."
+  admin:
+    access-input: "&eType access now using: all or exact:VIP or higher:VIP or lower:VIP or range:Default,VIP or multi:Default,VIP"
+    reward-input: "&eType the money reward amount now."
+    repeat-limit-input: "&eType the limited repeat count now."
+    target-input: "&eType the target now. Examples: ANY or ZOMBIE or PLAYER or STONE"
+    required-input: "&eType the required amount now."
+    type-name-input: "&eType the category name in chat now. Type cancel to abort."
+    achievement-name-input: "&eType the achievement name in chat now. Type cancel to abort."
+    task-name-input: "&eType the task name in chat now. Type cancel to abort."
+    permission-input: "&eType the permission in chat now. Type cancel to abort."
+    command-input: "&eType the command in chat now. Type cancel to abort."
+    created-type: "&aCreated category: {type}"
+    created-achievement: "&aCreated achievement: {achievement}"
+    created-task: "&aCreated task: {task}"
+    deleted-type: "&cDeleted category: {type}"
+    deleted-achievement: "&cDeleted achievement: {achievement}"
+    deleted-task: "&cDeleted task: {task}"
+    moved-achievement: "&aMoved achievement {achievement} to type {type}"
+    moved-task: "&aMoved task {task} to achievement {achievement}"
+    saved: "&aSaved successfully."
+
+# ==========================================
+# ENDERCHEST
+# ==========================================
+
+enderchest:
+  need-level-2: "&cYou need level 2 to open this page."
+  need-level-3: "&cYou need level 3 to open this page."
+  page-opened: "&aOpened page {page}."
+  page-locked: "&cThis page is not available to you."
+  sort-current-page: "&aSorted the current page."
+  admin:
+    level-saved: "&aSaved settings for level {level}."
+    rank-assigned: "&aAssigned rank {rank} to level {level}."
+    rank-moved: "&eMoved rank {rank} to another level."
+
+# ==========================================
+# TPA
+# ==========================================
+
+tpa:
+  request-sent: "&aTeleport request sent to {target}."
+  request-received: "&ePlayer {player} wants to teleport to you."
+  request-expired: "&cTeleport request was not accepted."
+  request-denied: "&cTeleport request was denied."
+  request-accepted: "&aTeleport request accepted."
+  cooldown: "&cYou must wait {seconds} seconds before sending another request."
+  no-self-request: "&cYou cannot send a request to yourself."
+  buttons:
+    accept: "&a[Accept]"
+    deny: "&c[Deny]"
+
+# ==========================================
+# DEATH
+# ==========================================
+
+death:
+  corpse-created: "&aYour items have been saved in your corpse."
+  corpse-failed: "&cYour corpse recovery chance failed this time."
+  corpse-max-reached: "&cYou reached the maximum active corpses."
+  compass-given: "&eYou were given a compass pointing to your death location."
+  corpse-recovered: "&aYour items, XP and level have been restored."
+  corpse-not-owner: "&cThis corpse does not belong to you."
+  corpse-direction: "&eCorpse: {direction} | Distance: {distance}"
+  back-prompt: "&eDo you want to go to your corpse now?"
+  back-teleported: "&aTeleported to your corpse location."
+  back-declined: "&7You ignored the corpse return prompt for now."
+  no-active-corpse: "&cYou do not have an active corpse to return to."
+  corpse-not-found-world: "&cThe corpse world is not available right now."
+  buttons:
+    accept: "&a[Accept]"
+    deny: "&c[Deny]"
+  direction:
+    front: "Front"
+    back: "Back"
+    left: "Left"
+    right: "Right"
+    up: "Up"
+    down: "Down"
+    here: "Here"
+  admin:
+    chance-input: "&eType the success chance now without %."
+    max-input: "&eType the maximum corpse count for this rank."
+    rank-saved: "&aSaved corpse settings for rank {rank}."
+
+# ==========================================
+# HOME
+# ==========================================
+
+home:
+  usage: "&eUsage: /home set <name> or /home <name>"
+  home-set: "&aHome saved: {name}"
+  home-teleported: "&aTeleported to home: {name}"
+  home-not-found: "&cHome {name} was not found."
+  home-limit-reached: "&cYou reached the maximum homes for your rank."
+  home-name-exists: "&cA home with this name already exists."
+  invalid-name: "&cInvalid home name."
+  home-deleted: "&aDeleted home: {name}"
+  home-edited: "&aEdited home: {name}"
+  cannot-edit-while-over-limit: "&cYou cannot edit homes because your current homes exceed your rank limit."
+  cannot-create-while-over-limit: "&cYou cannot create a new home because your current homes exceed your rank limit."
+  admin:
+    input-limit: "&eType the allowed home count for this rank."
+    rank-saved: "&aSaved home limit for rank {rank}."
+
+# ==========================================
+# SCOREBOARD
+# ==========================================
+
+scoreboard:
+  enabled: "&aScoreboard enabled."
+  disabled: "&cScoreboard disabled."
+  enabled-all: "&aScoreboard enabled for everyone."
+  disabled-all: "&cScoreboard disabled for everyone."
+  enabled-player: "&aScoreboard enabled for player {player}."
+  disabled-player: "&cScoreboard disabled for player {player}."
+
+# ==========================================
+# CLAN
+# ==========================================
+
+clan:
+  created: "&aClan {clan} created successfully."
+  create-no-money: "&cYou do not have enough money to create a clan."
+  invite-sent: "&aInvite sent to {player}."
+  invite-received: "&eYou received an invite to join clan {clan}."
+  join-request-sent: "&aJoin request sent to clan {clan}."
+  request-accepted: "&aYour request was accepted."
+  request-denied: "&cYour request was denied."
+  clan-full: "&cThe clan is now full."
+  left: "&eYou left the clan."
+  kicked: "&cYou were kicked from the clan."
+  disbanded: "&cThe clan has been disbanded."
+  chat-enabled: "&aClan chat enabled."
+  chat-disabled: "&cClan chat disabled."
+  chat-format: "&8[&bClan&8] &f{player}: &7{message}"
+  no-clan: "&cYou are not in a clan."
+  already-in-clan: "&cYou are already in a clan."
+  already-has-clan: "&cThat player is already in a clan."
+  clan-not-found: "&cClan not found."
+  clan-exists: "&cClan already exists."
+  usage: "&eUsage: /clan create|invite|join|accept|deny|requests|leave|kick|disband|info|chat|truce"
+  use-disband-as-leader: "&cYou are the clan leader. Use /clan disband."
+  info:
+    name: "&6Clan: &f{name} &7[{tag}]"
+    members: "&7Members: &f{members}/{max}"
+  requests:
+    received: "&ePlayer {player} wants to join your clan."
+    list-header: "&6Current join requests:"
+    list-entry: "&e{player} &7- &a[Accept] &c[Deny]"
+    none: "&7- none"
+    accept-button: "&a[Accept]"
+    deny-button: "&c[Deny]"
+  truce:
+    request-sent: "&aTruce request sent to clan {clan}."
+    request-received: "&eClan {clan} requests a truce for {duration} with {amount}."
+    accepted: "&aTruce accepted."
+    denied: "&cTruce denied."
+    cancelled: "&cTruce cancelled."
+    broken-lost-money: "&cYour pledged money was lost for breaking the truce."
+    broken-gained-money: "&aYou received the other side's pledge because they broke the truce."
+    not-enough-money: "&cYou do not have enough money for the truce pledge."
+
+# ==========================================
+# PORTAL
+# ==========================================
+
+portal:
+  no-nether-open: "&cYou do not have permission to open the Nether portal."
+  no-end-open: "&cYou do not have permission to open the End portal."
+  rank-nether-saved: "&aSaved Nether opening access for rank {rank}."
+  rank-end-saved: "&aSaved End opening access for rank {rank}."
+  player-nether-saved: "&aSaved Nether opening access for player {player}."
+  player-end-saved: "&aSaved End opening access for player {player}."
+
+# ==========================================
+# BANK
+# ==========================================
+
+bank:
+  balance: "&6Bank: &f{balance}"
+  transfer-success: "&aTransferred {amount} to {player}."
+  transfer-received: "&aYou received {amount} from {player}."
+  not-enough-money: "&cYou do not have enough money."
+  invalid-amount: "&cInvalid amount."
+  self-transfer: "&cYou cannot send money to yourself."
+  daily-claimed: "&aDaily reward claimed: {amount}"
+  daily-disabled: "&cDaily reward is disabled."
+  admin:
+    give-success: "&aGave {amount} to {player}."
+    set-success: "&aSet {player}'s balance to {amount}."
+    remove-success: "&aRemoved {amount} from {player}."
+    reset-success: "&aReset {player}'s balance."
+    input-daily: "&eType the daily reward amount for this rank."
+    daily-saved: "&aSaved daily reward for rank {rank}."
+    usage: "&eUsage: /bank give|set|remove|reset <player> <amount>"
+
+# ==========================================
+# SHOP
+# ==========================================
+
+shop:
+  sell-usage: "&cUsage: /sell <player> <price>"
+  no-items: "&cPut at least one item before continuing."
+  total-too-low: "&cThis sale total is too low to complete."
+  invalid-price: "&cThis price is too low."
+  invalid-compact-number: "&cUse a whole number like 5000 or 5K or 2M or 1B."
+  not-enough-money: "&cYou do not have enough money."
+  rank-disabled: "&cThis rank is not available right now."
+  rank-owned: "&cYou already own this rank or a higher rank."
+  rank-bought: "&aPurchased rank {rank} for {amount}."
+  system-sale-complete: "&aSale completed for &6{amount}&a."
+  system-sell-disabled: "&cSystem selling is disabled."
+  player-sell-disabled: "&cPlayer selling is disabled."
+  offer-sent: "&aOffer sent to {player} for &6{amount}&a."
+  offer-received: "&e{player} wants to sell you items for &6{amount}&e."
+  open-offers: "&a[View Offer]"
+  open-sell-list: "&a[View My Offers]"
+  dismiss-offer: "&7[Later]"
+  offer-cancelled: "&cCancelled your offer to {player}."
+  offer-rejected-seller: "&c{player} rejected your offer."
+  offer-rejected-buyer: "&cYou rejected {player}'s offer."
+  offer-accepted-seller: "&a{player} accepted your offer for &6{amount}&a."
+  offer-accepted-buyer: "&aAccepted {player}'s offer for &6{amount}&a."
+  reclaim-complete: "&aRecovered your reclaim items successfully."
+  reclaim-overflow: "&eYour inventory is still full. The remaining items stayed in reclaim."
+  items-restored: "&eSome items were moved safely to reclaim because your inventory was full."
+  price-chat-input: "&eType the new price for {target} in chat using whole numbers like 5K, 2M, or 1B. Type cancel to abort."
+  icon-cursor-required: "&cHold the item on your cursor or in your main hand, then right click again."

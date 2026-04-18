@@ -1,0 +1,22 @@
+language:
+  default: en
+  available:
+    - ar
+    - en
+
+compat:
+  target-runtime: paper
+  note: One runtime artifact for 1.8.9 to 1.21.11 needs version adapters. This project starts with a 1.21.11 Paper target and a compat architecture.
+
+modules:
+  rank: true
+  achievements: true
+  enderchest: true
+  tpa: true
+  death: true
+  home: true
+  scoreboard: true
+  clan: true
+  bank: true
+  portal: true
+  shop: true

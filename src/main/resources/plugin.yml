@@ -1,0 +1,49 @@
+name: YJCore
+version: ${version}
+main: yj.core.YJCorePlugin
+api-version: "1.13"
+authors: [OpenAI]
+description: Unified core plugin scaffold for ranks, achievements, homes, bank, clan, scoreboard and more.
+commands:
+  yjcore:
+    description: Core module maintenance commands
+  ar:
+    description: Set Arabic language
+  en:
+    description: Set English language
+  rank:
+    description: Rank module commands
+  ach:
+    description: Achievements module commands
+  ec:
+    description: EnderChest admin command
+  tpa:
+    description: Teleport request command
+  tpa_accept_internal:
+    description: internal
+  tpa_deny_internal:
+    description: internal
+  death:
+    description: Corpse settings admin command
+  home:
+    description: Home commands
+  sb:
+    description: Scoreboard commands
+  clan:
+    description: Clan commands
+  bank:
+    description: Bank commands
+  portal:
+    description: Portal opening access admin command
+  bal:
+    description: Show bank balance
+    aliases: [balance, money]
+  shop:
+    description: Shop commands
+  sell:
+    description: Sell items to players
+
+permissions:
+  yj.core.admin:
+    description: Full admin access to all YJCore module administration commands
+    default: op

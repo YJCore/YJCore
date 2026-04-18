@@ -1,0 +1,323 @@
+# ==========================================
+# GENERAL / العامة
+# ==========================================
+
+general:
+  players-only: "&cهذا الأمر للاعبين فقط."
+  module-restarted: "&aتمت إعادة تشغيل الموديول: {module}"
+  module-not-found: "&cالموديول غير موجود: {module}"
+  module-list: "&eالموديولات: &f{modules}"
+  usage-core-restart: "&eالاستخدام: /yjcore <module> restart أو /yjcore modules أو /yjcore validate"
+  compatibility-warning: "&eتحذير توافق: {details}"
+  no-permission: "&cليس لديك صلاحية."
+  player-not-found: "&cاللاعب غير موجود."
+  invalid-number: "&cالرقم غير صالح."
+  command-cancelled: "&7تم إلغاء العملية."
+  language-set-ar: "&aتم تغيير اللغة إلى العربية."
+  language-set-en: "&aتم تغيير اللغة إلى الإنجليزية."
+  rank-module-not-ready: "&cموديول الرتب غير جاهز الآن."
+  readiness-summary: "&eملخص الجاهزية: &aOK={ok} &eWARN={warn} &cFAIL={fail}"
+  readiness-item: "&7[{status}] &f{id}: &e{message}"
+  readiness-smoke: "&eتم تنفيذ فحص smoke runtime. راجع runtime-readiness.txt"
+  help:
+    header: "&6مساعدة YJCore"
+    admin-title: "&cأوامر الإدارة"
+    admin-modules: "&e/yjcore modules &7- يعرض جميع موديولات YJCore المركبة."
+    admin-validate: "&e/yjcore validate &7- يشغّل فحص الجاهزية للملفات والإعدادات وحالة التشغيل."
+    admin-smoke: "&e/yjcore smoke &7- يشغّل فحص التشغيل السريع ويكتب تفاصيل الجاهزية."
+    admin-restart: "&e/yjcore <module> restart &7- يعيد تشغيل موديول واحد من YJCore بشكل آمن."
+    player-title: "&aأوامر اللاعبين"
+    player-ar: "&e/ar &7- يغيّر لغتك إلى العربية."
+    player-en: "&e/en &7- يغيّر لغتك إلى الإنجليزية."
+    player-rank: "&e/rank &7- يعرض معلومات الرتب والرتبة الحالية والتفاصيل المتاحة."
+    player-ach: "&e/ach &7- يفتح الإنجازات والتقدم والجوائز الجاهزة للمطالبة."
+    player-ec: "&e/ec &7- يفتح صفحات الاندرشست حسب المستوى المفتوح لك."
+    player-tpa: "&e/tpa <player> &7- يرسل طلب انتقال إلى لاعب آخر."
+    player-death: "&e/death back &7- يعيدك إلى أحدث جثة نشطة إذا كانت متاحة."
+    player-home: "&e/home &7- يفتح قائمة المنازل للحفظ والانتقال والإدارة."
+    player-sb: "&e/sb &7- يفعّل أو يعطّل ظهور السكوربورد."
+    player-clan: "&e/clan &7- يفتح أوامر الكلان مثل الإنشاء والدعوات والشات والإدارة."
+    player-bank: "&e/bank &7- يفتح البنك والرصيد والجوائز اليومية."
+    player-bal: "&e/bal &7- يعرض رصيدك الحالي."
+    player-shop: "&e/shop &7- يفتح نظام الشوب ومتجر الرتب وواجهات البيع عند السماح بذلك."
+    player-sell: "&e/sell <player> <price> &7- ينشئ عرض بيع أغراض من لاعب إلى لاعب."
+
+# ==========================================
+# RANK / الرتب
+# ==========================================
+
+rank:
+  set-success: "&aتم إعطاء الرتبة {rank} إلى {player}."
+  reset-success: "&aتمت إعادة رتبة {player} إلى الافتراضية."
+  remove-success: "&aتم حذف رتبة {player} الحالية."
+  rank-up: "&aتمت ترقيتك إلى الرتبة {rank}."
+  no-rank-found: "&cالرتبة غير موجودة."
+  perms-added: "&aتمت إضافة البيرمشن {permission} إلى {player}."
+  perms-removed: "&cتم حذف البيرمشن {permission} من {player}."
+  list: "&eالرتب: &f{ranks}"
+  extra-permissions: "&eالبيرمشنات الإضافية لـ {player}: &f{permissions}"
+
+  help:
+    list: "&e/rank list"
+    info: "&e/rank info <rank>"
+    set: "&e/rank set <player> <rank>"
+    reset: "&e/rank reset <player>"
+    remove: "&e/rank remove <player>"
+    perms-add: "&e/rank perms add <player> <permission>"
+    perms-remove: "&e/rank perms remove <player> <permission>"
+    perms-list: "&e/rank perms list <player>"
+    playerinfo: "&e/rank playerinfo <player>"
+
+  info:
+    rank: "&eالرتبة: &f{rank}"
+    weight: "&eالوزن: &f{weight}"
+    default: "&eالافتراضية: &f{default}"
+    display: "&eالاسم الظاهر: &f{display}"
+    permissions: "&eالبيرمشنات: &f{permissions}"
+
+  player-info-line-player: "&eاللاعب: &f{player}"
+  player-info-line-rank: "&eالرتبة: &f{rank}"
+  player-info-line-effective: "&eالبيرمشنات الفعلية: &f{permissions}"
+
+# ==========================================
+# ACHIEVEMENTS / الإنجازات
+# ==========================================
+
+achievements:
+  task-completed: "&aلقد أتممت المهمة: {task}"
+  task-reward-received: "&6استلمت جائزة المهمة: {reward}"
+  achievement-completed: "&aلقد أنهيت الإنجاز: {achievement}"
+  achievement-ready-to-claim: "&eالإنجاز {achievement} أصبح جاهزًا للمطالبة. استخدم /ach"
+  achievement-claimed: "&aتمت مطالبة جائزة الإنجاز: {achievement}"
+  claim-all-claimed: "&aتمت مطالبة كل الإنجازات الجاهزة: {count}"
+  no-achievements-to-claim: "&7لا يوجد لديك إنجازات جاهزة للمطالبة."
+
+  admin:
+    access-input: "&eاكتب الآن الوصول بصيغة: all أو exact:VIP أو higher:VIP أو lower:VIP أو range:Default,VIP أو multi:Default,VIP"
+    reward-input: "&eاكتب الآن قيمة الجائزة المالية."
+    repeat-limit-input: "&eاكتب الآن عدد مرات التكرار المحدد."
+    target-input: "&eاكتب الآن الهدف. أمثلة: ANY أو ZOMBIE أو PLAYER أو STONE"
+    required-input: "&eاكتب الآن العدد المطلوب."
+    type-name-input: "&eاكتب الآن اسم التصنيف في الشات. اكتب cancel للإلغاء."
+    achievement-name-input: "&eاكتب الآن اسم الإنجاز في الشات. اكتب cancel للإلغاء."
+    task-name-input: "&eاكتب الآن اسم المهمة في الشات. اكتب cancel للإلغاء."
+    permission-input: "&eاكتب الآن البيرمشن في الشات. اكتب cancel للإلغاء."
+    command-input: "&eاكتب الآن الأمر في الشات. اكتب cancel للإلغاء."
+    created-type: "&aتم إنشاء التصنيف: {type}"
+    created-achievement: "&aتم إنشاء الإنجاز: {achievement}"
+    created-task: "&aتم إنشاء المهمة: {task}"
+    deleted-type: "&cتم حذف التصنيف: {type}"
+    deleted-achievement: "&cتم حذف الإنجاز: {achievement}"
+    deleted-task: "&cتم حذف المهمة: {task}"
+    moved-achievement: "&aتم نقل الإنجاز {achievement} إلى النوع {type}"
+    moved-task: "&aتم نقل المهمة {task} إلى الإنجاز {achievement}"
+    saved: "&aتم الحفظ بنجاح."
+
+# ==========================================
+# ENDERCHEST / الاندرشست
+# ==========================================
+
+enderchest:
+  need-level-2: "&cتحتاج مستوى 2 لفتح هذه الصفحة."
+  need-level-3: "&cتحتاج مستوى 3 لفتح هذه الصفحة."
+  page-opened: "&aتم فتح الصفحة {page}."
+  page-locked: "&cهذه الصفحة غير متاحة لك."
+  sort-current-page: "&aتم ترتيب محتويات الصفحة الحالية."
+  admin:
+    level-saved: "&aتم حفظ إعدادات المستوى {level}."
+    rank-assigned: "&aتم ربط الرتبة {rank} بالمستوى {level}."
+    rank-moved: "&eتم نقل الرتبة {rank} من مستوى إلى مستوى آخر."
+
+# ==========================================
+# TPA / الانتقال
+# ==========================================
+
+tpa:
+  request-sent: "&aتم إرسال طلب انتقال إلى {target}."
+  request-received: "&eاللاعب {player} يريد الانتقال إليك."
+  request-expired: "&cلم تتم الموافقة على طلب الانتقال."
+  request-denied: "&cتم رفض طلب الانتقال."
+  request-accepted: "&aتم قبول طلب الانتقال."
+  cooldown: "&cيجب الانتظار {seconds} ثانية قبل إرسال طلب جديد."
+  no-self-request: "&cلا يمكنك إرسال طلب لنفسك."
+  buttons:
+    accept: "&a[موافقة]"
+    deny: "&c[رفض]"
+
+# ==========================================
+# DEATH / الجثث
+# ==========================================
+
+death:
+  corpse-created: "&aتم حفظ أغراضك في جثتك."
+  corpse-failed: "&cلم تنجح فرصة استرجاع الجثة هذه المرة."
+  corpse-max-reached: "&cوصلت إلى الحد الأقصى من الجثث النشطة."
+  compass-given: "&eتم إعطاؤك بوصلة تدلك على مكان موتك."
+  corpse-recovered: "&aتم استرجاع أغراضك وخبرتك ومستواك بنجاح."
+  corpse-not-owner: "&cهذه الجثة ليست لك."
+  corpse-direction: "&eالجثة: {direction} | المسافة: {distance}"
+  back-prompt: "&eهل تريد الذهاب إلى جثتك الآن؟"
+  back-teleported: "&aتم نقلك إلى مكان جثتك."
+  back-declined: "&7تم تجاهل الرجوع إلى الجثة الآن."
+  no-active-corpse: "&cلا توجد لديك جثة نشطة للرجوع إليها."
+  corpse-not-found-world: "&cتعذر الوصول إلى عالم الجثة الآن."
+  buttons:
+    accept: "&a[موافقة]"
+    deny: "&c[رفض]"
+  direction:
+    front: "أمام"
+    back: "خلف"
+    left: "يسار"
+    right: "يمين"
+    up: "فوق"
+    down: "تحت"
+    here: "هنا"
+  admin:
+    chance-input: "&eاكتب الآن نسبة النجاح بدون علامة %."
+    max-input: "&eاكتب الآن الحد الأقصى للجثث لهذه الرتبة."
+    rank-saved: "&aتم حفظ إعدادات الجثث للرتبة {rank}."
+
+# ==========================================
+# HOME / المنازل
+# ==========================================
+
+home:
+  usage: "&eالاستخدام: /home set <name> أو /home <name>"
+  home-set: "&aتم حفظ الـ Home: {name}"
+  home-teleported: "&aتم نقلك إلى الـ Home: {name}"
+  home-not-found: "&cالـ Home {name} غير موجود."
+  home-limit-reached: "&cوصلت إلى الحد الأقصى من الـ Homes لهذه الرتبة."
+  home-name-exists: "&cيوجد Home بهذا الاسم بالفعل."
+  invalid-name: "&cاسم الـ Home غير صالح."
+  home-deleted: "&aتم حذف الـ Home: {name}"
+  home-edited: "&aتم تعديل الـ Home: {name}"
+  cannot-edit-while-over-limit: "&cلا يمكنك تعديل الـ Homes لأن عددها الحالي أعلى من الحد المسموح لرتبتك."
+  cannot-create-while-over-limit: "&cلا يمكنك إنشاء Home جديد لأن عدد الـ Homes الحالية أعلى من الحد المسموح لرتبتك."
+  admin:
+    input-limit: "&eاكتب الآن عدد الـ Homes المسموح لهذه الرتبة."
+    rank-saved: "&aتم حفظ حد الـ Homes للرتبة {rank}."
+
+# ==========================================
+# SCOREBOARD / السكوربورد
+# ==========================================
+
+scoreboard:
+  enabled: "&aتم تشغيل الـ Scoreboard."
+  disabled: "&cتم إيقاف الـ Scoreboard."
+  enabled-all: "&aتم تشغيل الـ Scoreboard للجميع."
+  disabled-all: "&cتم إيقاف الـ Scoreboard للجميع."
+  enabled-player: "&aتم تشغيل الـ Scoreboard للاعب {player}."
+  disabled-player: "&cتم إيقاف الـ Scoreboard للاعب {player}."
+
+# ==========================================
+# CLAN / الكلان
+# ==========================================
+
+clan:
+  created: "&aتم إنشاء الكلان {clan} بنجاح."
+  create-no-money: "&cلا تملك المال الكافي لإنشاء كلان."
+  invite-sent: "&aتم إرسال الدعوة إلى {player}."
+  invite-received: "&eلقد تلقيت دعوة للانضمام إلى الكلان {clan}."
+  join-request-sent: "&aتم إرسال طلب الانضمام إلى الكلان {clan}."
+  request-accepted: "&aتم قبولك في الكلان."
+  request-denied: "&cتم رفض طلبك."
+  clan-full: "&cالكلان أصبح ممتلئًا."
+  left: "&eلقد غادرت الكلان."
+  kicked: "&cتم طردك من الكلان."
+  disbanded: "&cتم حل الكلان."
+  chat-enabled: "&aتم تفعيل شات الكلان."
+  chat-disabled: "&cتم تعطيل شات الكلان."
+  chat-format: "&8[&bClan&8] &f{player}: &7{message}"
+  no-clan: "&cأنت لست داخل كلان."
+  already-in-clan: "&cأنت داخل كلان بالفعل."
+  already-has-clan: "&cاللاعب داخل كلان بالفعل."
+  clan-not-found: "&cالكلان غير موجود."
+  clan-exists: "&cالكلان موجود بالفعل."
+  usage: "&eالاستخدام: /clan create|invite|join|accept|deny|requests|leave|kick|disband|info|chat|truce"
+  use-disband-as-leader: "&cأنت قائد الكلان، استخدم /clan disband."
+  info:
+    name: "&6Clan: &f{name} &7[{tag}]"
+    members: "&7Members: &f{members}/{max}"
+  requests:
+    received: "&eاللاعب {player} يريد الانضمام إلى كلانك."
+    list-header: "&6طلبات الانضمام الحالية:"
+    list-entry: "&e{player} &7- &a[موافقة] &c[رفض]"
+    none: "&7- لا يوجد"
+    accept-button: "&a[موافقة]"
+    deny-button: "&c[رفض]"
+  truce:
+    request-sent: "&aتم إرسال طلب هدنة إلى {clan}."
+    request-received: "&eالكلان {clan} يطلب هدنة لمدة {duration} مقابل {amount}."
+    accepted: "&aتم قبول الهدنة."
+    denied: "&cتم رفض الهدنة."
+    cancelled: "&cتم إلغاء الهدنة."
+    broken-lost-money: "&cتمت مصادرة رهنك بسبب نكث الهدنة."
+    broken-gained-money: "&aحصلت على رهن الطرف الآخر بسبب نكث الهدنة."
+    not-enough-money: "&cلا تملك المال الكافي لرهن الهدنة."
+
+# ==========================================
+# PORTAL / البوابة
+# ==========================================
+
+portal:
+  no-nether-open: "&cأنت ما عندك صلاحية فتح النذر."
+  no-end-open: "&cأنت ما عندك صلاحية فتح الإند."
+  rank-nether-saved: "&aتم حفظ صلاحية فتح النذر للرتبة {rank}."
+  rank-end-saved: "&aتم حفظ صلاحية فتح الإند للرتبة {rank}."
+  player-nether-saved: "&aتم حفظ صلاحية فتح النذر للاعب {player}."
+  player-end-saved: "&aتم حفظ صلاحية فتح الإند للاعب {player}."
+
+# ==========================================
+# BANK / البنك
+# ==========================================
+
+bank:
+  balance: "&6Bank: &f{balance}"
+  transfer-success: "&aتم تحويل {amount} إلى {player}."
+  transfer-received: "&aاستلمت {amount} من {player}."
+  not-enough-money: "&cلا تملك هذا المبلغ."
+  invalid-amount: "&cالمبلغ غير صالح."
+  self-transfer: "&cلا يمكنك التحويل لنفسك."
+  daily-claimed: "&aتم استلام المكافأة اليومية: {amount}"
+  daily-disabled: "&cالمكافأة اليومية غير مفعلة."
+  admin:
+    give-success: "&aتم إعطاء {amount} إلى {player}."
+    set-success: "&aتم تعيين رصيد {player} إلى {amount}."
+    remove-success: "&aتم خصم {amount} من {player}."
+    reset-success: "&aتمت إعادة ضبط رصيد {player}."
+    input-daily: "&eاكتب الآن قيمة المكافأة اليومية لهذه الرتبة."
+    daily-saved: "&aتم حفظ المكافأة اليومية للرتبة {rank}."
+    usage: "&eالاستخدام: /bank give|set|remove|reset <player> <amount>"
+
+# ==========================================
+# SHOP / المتجر
+# ==========================================
+
+shop:
+  sell-usage: "&cالاستخدام: /sell <player> <price>"
+  no-items: "&cضع غرضًا واحدًا على الأقل قبل المتابعة."
+  total-too-low: "&cإجمالي البيع منخفض جدًا لإتمام العملية."
+  invalid-price: "&cهذا السعر منخفض جدًا."
+  invalid-compact-number: "&cاستخدم رقمًا صحيحًا مثل 5000 أو 5K أو 2M أو 1B."
+  not-enough-money: "&cلا تملك المال الكافي."
+  rank-disabled: "&cهذه الرتبة غير متاحة حاليًا."
+  rank-owned: "&cأنت تملك هذه الرتبة أو رتبة أعلى منها."
+  rank-bought: "&aتم شراء الرتبة {rank} مقابل {amount}."
+  system-sale-complete: "&aتمت عملية البيع مقابل &6{amount}&a."
+  system-sell-disabled: "&cبيع النظام معطل."
+  player-sell-disabled: "&cبيع اللاعبين معطل."
+  offer-sent: "&aتم إرسال عرضك إلى {player} مقابل &6{amount}&a."
+  offer-received: "&e{player} يريد بيعك أغراضًا مقابل &6{amount}&e."
+  open-offers: "&a[عرض الصفقة]"
+  open-sell-list: "&a[عروضي الحالية]"
+  dismiss-offer: "&7[لاحقًا]"
+  offer-cancelled: "&cتم إلغاء عرضك إلى {player}."
+  offer-rejected-seller: "&cرفض {player} عرضك."
+  offer-rejected-buyer: "&cتم رفض عرض {player}."
+  offer-accepted-seller: "&aقبل {player} عرضك مقابل &6{amount}&a."
+  offer-accepted-buyer: "&aتم قبول عرض {player} مقابل &6{amount}&a."
+  reclaim-complete: "&aتم استرجاع أغراض الاسترداد بنجاح."
+  reclaim-overflow: "&eالإنفنتوري ما زال ممتلئًا. بقيت الأغراض المتبقية في الاسترداد."
+  items-restored: "&eتم نقل بعض الأغراض بأمان إلى الاسترداد لأن الإنفنتوري كان ممتلئًا."
+  price-chat-input: "&eاكتب السعر الجديد لـ {target} في الشات باستخدام أرقام صحيحة مثل 5K أو 2M أو 1B. اكتب cancel للإلغاء."
+  icon-cursor-required: "&cأمسك الأيتم على الكيرسر أو في يدك الأساسية ثم اضغط يمين مرة أخرى."
